@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="pakistan-healthy-diet-cost-fao.png" alt=" Exploratory Data Analysis (EDA) " width="900"/>
+  <a href="https://www.kaggle.com/writeups/hassanjameelahmed/food-and-agriculture-organization-fao" target="_blank">
+    <img src="pakistan-healthy-diet-cost-fao.png" alt="pakistan" width="600">
+  </a>
 </p>
 
 [dataset_description.md](https://github.com/user-attachments/files/24749560/dataset_description.md)
